@@ -3,8 +3,9 @@
 <p align="center">PPO-based service placement, routing, and bandwidth allocation for edge networks.</p>
 
 <p align="center">
-  <a href="https://github.com/OrsoF/service-placement-deployable/actions/workflows/ci.yml"><img src="https://github.com/OrsoF/service-placement-deployable/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-2563a6" alt="Python 3.10+"></a>
+  <a href="https://github.com/OrsoF/service-placement-deployable/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/OrsoF/service-placement-deployable/ci.yml?label=Tests" alt="Tests"></a>
+  <a href="https://github.com/OrsoF/service-placement-deployable/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/OrsoF/service-placement-deployable/ci.yml?label=Code%20Quality" alt="Code Quality"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python%20versions-3.10%2B-blue" alt="Python versions: 3.10+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-087f82" alt="MIT license"></a>
 </p>
 
